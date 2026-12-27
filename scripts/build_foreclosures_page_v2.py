@@ -146,7 +146,7 @@ def main() -> int:
     <nav aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="cloud-fronts-summary.html">About</a>
-      <a href="research-grant.html">AAAI Research</a>
+      <a href="research-grant.html">AI Research</a>
       <a href="hud-analytics.html">HUD Analytics</a>
       <a href="hud-grant-proposal.html">HUD Grant Proposal</a>
       <a href="section3.html">Compliance</a>

@@ -167,7 +167,7 @@ Clean, readable article column (760px, 1.08rem/1.75). The kicker "Blog · announ
 - `h2::after` (`:289-296`) paints a 3rem gold-to-amber bar in `#fff0c7 -> #ffe0c2`; on cream and white it is invisible, so every h2 reads as a plain grey rule. Use `var(--brand-blue)` or `var(--brand-gold-dark)`.
 - `--color-text: #000000` (`:37`) on cream and `#ffffff` on navy: both are harsher than the palette. Navy text `#0b1528` in light and `#e8edf7` in dark keeps >15:1 and matches the brand.
 - `.btn-primary` shadows use `hsla(207, 90%, 52%)` (`:864`, `:868`), the previous blue; use `hsla(222, 83%, 53%, .3)` to match `#2463eb`.
-- `.hero-gradient-usda`, `.aaai-hero`, `.conference-banner`, `.foreclosure-*`, `.glossary*`, `.publication-card`, `.stats-bar`, `.who-we-are`, `.principle-grid`, `.breadcrumb`, `.who-profiles` (`:557-563`, `:1061-1133`, `:1164-1201`, `:912-1033`) are unused by any page in this repo. Roughly a third of the stylesheet is for the research site. Not urgent, but a `scripts/unused_css.py` pass before the next redesign would make the file reviewable.
+- `.hero-gradient-usda`, `.conference-banner`, `.foreclosure-*`, `.glossary*`, `.publication-card`, `.stats-bar`, `.who-we-are`, `.principle-grid`, `.breadcrumb`, `.who-profiles` (`:557-563`, `:1061-1133`, `:1164-1201`, `:912-1033`) are unused by any page in this repo. Roughly a third of the stylesheet is for the research site. Not urgent, but a `scripts/unused_css.py` pass before the next redesign would make the file reviewable.
 - `motion`: `.card`, `.service-card`, `.btn`, `#back-to-top` all animate transform; there is no `@media (prefers-reduced-motion: reduce)` block. Add one that sets `transition: none; animation: none; scroll-behavior: auto`.
 
 ---

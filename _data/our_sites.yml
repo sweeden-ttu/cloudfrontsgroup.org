@@ -1,0 +1,7 @@
+# Our other sites, rendered by _includes/footer.html in this order.
+- label: Cloud Fronts apps
+  url: https://www.cloudfronts.group/
+- label: Legal Luminary
+  url: https://legalluminary.com/
+- label: Scott Weeden’s blog
+  url: https://scottweeden.online/

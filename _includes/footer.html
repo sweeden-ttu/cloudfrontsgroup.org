@@ -10,6 +10,11 @@
   <a href="{{ rp }}{{ link.href }}">{{ link.label }}</a>{% unless forloop.last %} &middot;{% endunless %}
 {%- endfor %}
   </div>
+  <div class="footer-nav">Our other sites:
+{%- for s in site.data.our_sites %}
+  <a href="{{ s.url }}">{{ s.label }}</a>{% unless forloop.last %} &middot;{% endunless %}
+{%- endfor %}
+  </div>
    <p class="footer-contact">Scott Weeden: <a href="#" class="eml" data-eml="scottweeden" data-dom="cloudfrontsgroup.org">click to reveal</a> &middot; Johnathan King: <a href="#" class="eml" data-eml="johnathanking" data-dom="cloudfrontsgroup.org">click to reveal</a> &middot; Phone: {{ site.phone }}</p>
   <p class="footer-copy">&copy; {{ site.time | date: '%Y' }} {{ site.title }}. All rights reserved.</p>
 </footer>
